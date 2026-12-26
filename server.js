@@ -16,7 +16,7 @@ app.use(cookieParser());
 
 console.log("hello")
 
-app.use('/user', authRoutes);
+app.use('/api/auth', authRoutes);
 app.use('/user', todoRoutes);
 app.get('/healthz', (req, res) => {
   res.status(200).json({ status: 'ok' });
